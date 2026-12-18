@@ -2,7 +2,7 @@
 title: Platform Stats
 tags: [platform, reference, generated]
 summary: Generated counts of the things prose keeps getting wrong — entities, migrations, modules, providers. Regenerated weekly; never hand-edited.
-last_reconciled: 2026-12-17
+last_reconciled: 2026-12-18
 ---
 
 # Platform Stats
@@ -16,8 +16,8 @@ counts. If you catch yourself typing a number a script could count, link here in
 
 | What | Repo | Count |
 |---|---|---|
-| PostgreSQL entities | `ally-be` | 556 |
-| TypeORM migrations | `ally-be` | 991 |
+| PostgreSQL entities | `ally-be` | 557 |
+| TypeORM migrations | `ally-be` | 996 |
 | Feature modules | `ally-be` | 108 |
 | WebSocket gateways | `ally-be` | 11 |
 | Weaviate collections | `ally-ai` | 13 |
@@ -29,4 +29,4 @@ counts. If you catch yourself typing a number a script could count, link here in
 | Applications | `ally-web` | 2 |
 | Shared libraries | `ally-web` | 1 |
 
-_Counted on 2026-12-17._
+_Counted on 2026-12-18._

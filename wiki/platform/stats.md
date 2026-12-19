@@ -16,8 +16,8 @@ counts. If you catch yourself typing a number a script could count, link here in
 
 | What | Repo | Count |
 |---|---|---|
-| PostgreSQL entities | `ally-be` | 562 |
-| TypeORM migrations | `ally-be` | 1,007 |
+| PostgreSQL entities | `ally-be` | 565 |
+| TypeORM migrations | `ally-be` | 1,012 |
 | Feature modules | `ally-be` | 109 |
 | WebSocket gateways | `ally-be` | 11 |
 | Weaviate collections | `ally-ai` | 13 |

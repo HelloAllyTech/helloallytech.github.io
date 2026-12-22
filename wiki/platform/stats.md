@@ -17,12 +17,12 @@ counts. If you catch yourself typing a number a script could count, link here in
 | What | Repo | Count |
 |---|---|---|
 | PostgreSQL entities | `ally-be` | 566 |
-| TypeORM migrations | `ally-be` | 1,015 |
-| Feature modules | `ally-be` | 109 |
+| TypeORM migrations | `ally-be` | 1,017 |
+| Feature modules | `ally-be` | 110 |
 | WebSocket gateways | `ally-be` | 11 |
 | Weaviate collections | `ally-ai` | 13 |
 | Weaviate migrations | `ally-ai` | 13 |
-| API endpoint modules | `ally-ai` | 28 |
+| API endpoint modules | `ally-ai` | 29 |
 | Event types | `ally-ai-learn` | 10 |
 | TTS / STT / LLM providers | `ally-ai-learn` | 14 |
 | Numbered developer guides | `ally-ai-learn` | 12 |

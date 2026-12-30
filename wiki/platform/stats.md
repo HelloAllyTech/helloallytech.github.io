@@ -27,6 +27,6 @@ counts. If you catch yourself typing a number a script could count, link here in
 | TTS / STT / LLM providers | `ally-ai-learn` | 14 |
 | Numbered developer guides | `ally-ai-learn` | 12 |
 | Applications | `ally-web` | 2 |
-| Shared libraries | `ally-web` | 3 |
+| Shared libraries | `ally-web` | 2 |
 
 _Counted on 2026-12-30._
